@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-secondary: "Playfair Display";
+}
+
+body {
+  @apply bg-black;
+}
+
+.bg-hero {
+  background-image: url("/Porten.svg");
+  background-position: center;
+  background-size: cover;
+}
+
+.bg-collection {
+  background-image: url("/NewCollection.svg");
+  background-position: center;
+  background-size: cover;
+}
