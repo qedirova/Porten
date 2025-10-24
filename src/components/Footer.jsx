@@ -1,5 +1,6 @@
 import React from "react";
 import Container from "./Container";
+import FooterColumn from "./FooterColumn.jsx";
 
 export default function Footer() {
   const footerLinks = [
@@ -11,11 +12,8 @@ export default function Footer() {
   ];
   return (
     <footer className="bg-footer pt-20 pb-25">
-      <Container className="flex justify-between">
-        <div className="text-white">
-          <h3 className="text-2xl font-normal uppercase font-secondary mb-8">
-            О магазине
-          </h3>
+      <Container className="flex justify-center gap-15">
+        <FooterColumn title={" О магазине"}>
           <p className="text-sm font-normal max-w-87.5 ">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mi semper
             viverra nunc cursus tortor lectus nunc nulla nibh. Egestas amet
@@ -24,23 +22,21 @@ export default function Footer() {
             porttitor odio ultricies massa pharetra leo. Et ipsum urna fames in
             sit mi ultrices nisi, nunc.
           </p>
-        </div>
-        <div className="text-white">
-          <h3 className="text-2xl font-normal uppercase font-secondary text-center mb-8  ">
-            Категории
-          </h3>
-          <ul className="flex gap-5 flex-wrap items-center justify-center ">
+        </FooterColumn>
+        <FooterColumn title={"Категории"}>
+          <div className="flex flex-wrap gap-5">
             {footerLinks.map((item) => (
-              <li key={item.id} className="bg-[#0F0F0F] py-2.5 px-5 ">
-                <a href={item.href}>{item.title}</a>
-              </li>
+              <a
+                key={item.id}
+                className="bg-[#0F0F0F] py-2.5 px-5 "
+                href={item.href}
+              >
+                {item.title}
+              </a>
             ))}
-          </ul>
-        </div>
-        <div className="text-white">
-          <h3 className="text-2xl font-normal uppercase font-secondary mb-8">
-            рассылка
-          </h3>
+          </div>
+        </FooterColumn>
+        <FooterColumn title={"рассылка"}>
           <div className="felx gap-9.25">
             <p className="text-sm font-normal  max-w-87.5 ">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mi semper
@@ -55,7 +51,7 @@ export default function Footer() {
               <button>ПОДПИСАТЬСЯ</button>
             </div>
           </div>
-        </div>
+        </FooterColumn>
       </Container>
     </footer>
   );

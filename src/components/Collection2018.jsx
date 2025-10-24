@@ -2,9 +2,9 @@ import React from "react";
 
 export default function Collection2018() {
   return (
-    <div className="grid text-white grid-cols-2">
+    <div className="grid text-white grid-cols-1 xl:grid-cols-2">
       <img src="/Collection2018.jpg" alt="foto" />
-      <div className="py-25 flex  items-center justify-center flex-col gap-15">
+      <div className="py-15 flex  items-center justify-center flex-col gap-15">
         <h1 className=" font-normal text-4xl font-secondary uppercase">
           коллекция 2018
         </h1>
@@ -26,3 +26,9 @@ export default function Collection2018() {
     </div>
   );
 }
+
+// sm: 640px
+// md: 768px
+// lg: 1024px
+// xl: 1280px
+// 2xl: 1580px
